@@ -1,0 +1,10 @@
+{
+  "name": "is-palindrome",
+  "version": "1.0.0",
+  "description": "Checks if a string is a palindrome, ignoring case and non-alphanumeric characters",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "license": "MIT"
+}
